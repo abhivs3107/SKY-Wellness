@@ -1,0 +1,12 @@
+# Roadmap
+- [x] Database, roles, owner access for abhi.vs3107@gmail.com (granted when that account is created)
+- [x] Phone app: Today, Gym, Physio, Shop, Assistant, account, forms
+- [x] Owner portal at /skywellnessmanager, including adding/removing admins
+- [x] arun.png (trainer), mam.png (physiotherapist), gym.heic (gym floor) placed
+- [x] Public website: home, gym, physiotherapy, supplements, contact (requests go through WhatsApp or phone)
+- [ ] Owner to create the owner account (abhi.vs3107@gmail.com) and publish the website
+- [ ] Signed-in flows not yet exercised end to end (needs a confirmed account): sending requests, assistant replies, owner portal saves
+- [ ] Owner to enter: fees, opening hours, real products, qualifications, trainer intro
+- [ ] Photo upload from the portal (currently photo links only; public file storage is blocked in this workspace)
+- [ ] Store publishing: listing, privacy URL after first publish, Google sign-in if wanted
+- [ ] WhatsApp notifications to the owner on new requests (needs a WhatsApp Business connection)
